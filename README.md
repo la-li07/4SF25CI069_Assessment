@@ -270,11 +270,12 @@ The project provides a foundation for further research into accident severity pr
 ## 15. Project Structure
 
 ```text
-US_Accident_Analysis/
+4SF25CI069_Assessment/
 │
-├── US_Accidents_PySpark_Separate_Cells.ipynb
 ├── README.md
-└── parquet_output_screenshot.png
+├── final_project_US_Accidents.ipynb
+├── parquet_output1.png
+└── parquet_output2.png
 ```
 
 ## 16. How to Run the Project
